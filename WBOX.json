@@ -29,7 +29,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "timeout": 90
+      "timeout": 90,
+      "jar": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/gulu_v14.jar;md5;d47439ffd0e8e7915fb5b2c17ae44e5c"
     },
     {
       "key": "河豚",
